@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ── Primary SEO ─────────────────────────────────────────────────── -->
+    <title>Boomsaventures – Performance Marketing & Growth Agency</title>
+    <meta name="description" content="Boomsaventures is a performance marketing agency specialising in paid ads, organic growth, SEO, influencer marketing and brand strategy. Grow your business with data-driven campaigns." />
+    <meta name="keywords" content="performance marketing, paid ads, organic growth, SEO agency, influencer marketing, brand strategy, digital marketing" />
+    <meta name="author" content="Boomsaventures" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://boomsaventures.com/" />
+
+    <!-- ── Open Graph ──────────────────────────────────────────────────── -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Boomsaventures" />
+    <meta property="og:title" content="Boomsaventures – Performance Marketing & Growth Agency" />
+    <meta property="og:description" content="Boomsaventures is a performance marketing agency specialising in paid ads, organic growth, SEO, influencer marketing and brand strategy." />
+    <meta property="og:url" content="https://boomsaventures.com/" />
+    <meta property="og:image" content="https://boomsaventures.com/blogo.svg" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- ── Twitter Card ────────────────────────────────────────────────── -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Boomsaventures – Performance Marketing & Growth Agency" />
+    <meta name="twitter:description" content="Boomsaventures is a performance marketing agency specialising in paid ads, organic growth, SEO, influencer marketing and brand strategy." />
+    <meta name="twitter:image" content="https://boomsaventures.com/blogo.svg" />
+
+    <!-- ── Favicon ─────────────────────────────────────────────────────── -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+    <!-- ── Font loading (no render-block) ─────────────────────────────── -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Questrial&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Questrial&display=swap" />
+    </noscript>
+
+    <!-- ── Google Analytics GA4 ───────────────────────────────────────── -->
+    <!-- REPLACE G-XXXXXXXXXX with your real GA4 Measurement ID -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      // Default consent denied until user accepts cookie banner
+      gtag('consent', 'default', {
+        analytics_storage: 'denied',
+        ad_storage: 'denied'
+      });
+      gtag('config', 'G-XXXXXXXXXX', { anonymize_ip: true });
+    </script>
+
+    <!-- ── Hotjar Heatmap ─────────────────────────────────────────────── -->
+    <!-- REPLACE XXXXXXX with your real Hotjar Site ID -->
+    <script>
+      (function(h,o,t,j,a,r){
+        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+        h._hjSettings={hjid:XXXXXXX,hjsv:6};
+        a=o.getElementsByTagName('head')[0];
+        r=o.createElement('script');r.async=1;
+        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+        a.appendChild(r);
+      })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+    </script>
+
+    <!-- ── Sentry Error Tracking ──────────────────────────────────────── -->
+    <!-- REPLACE YOUR_SENTRY_DSN with your real Sentry DSN -->
+    <script
+      src="https://browser.sentry-cdn.com/7.99.0/bundle.tracing.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      if (window.Sentry) {
+        Sentry.init({
+          dsn: "https://YOUR_SENTRY_DSN@sentry.io/YOUR_PROJECT_ID",
+          tracesSampleRate: 0.2,
+        });
+      }
+    </script>
+
+    <!-- ── JSON-LD: Organisation ──────────────────────────────────────── -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Boomsaventures",
+      "url": "https://boomsaventures.com",
+      "logo": "https://boomsaventures.com/blogo.svg",
+      "description": "Performance marketing agency specialising in paid ads, organic growth, SEO, influencer marketing and brand strategy.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": "English"
+      }
+    }
+    </script>
+
+    <!-- ── JSON-LD: WebSite (Sitelinks Search) ────────────────────────── -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Boomsaventures",
+      "url": "https://boomsaventures.com",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://boomsaventures.com/blog?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/client/App.tsx"></script>
+  </body>
+</html>
