@@ -391,7 +391,7 @@ const BroadcastSection: React.FC = () => {
           }}
         >
           <img
-            src="/ex3.png"
+            src="https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ex3.png"
             alt="Broadcast visual"
             style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center top" }}
           />

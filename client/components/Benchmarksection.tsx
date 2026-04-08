@@ -445,7 +445,7 @@ const Benchmarksection: React.FC = () => {
           }}
         >
           <img
-            src="/ex5.png"
+            src="https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ex5.png"
             alt="Benchmark visual"
             style={{ width: "100%", height: "100%", objectFit: "contain" }}
           />

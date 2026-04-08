@@ -551,7 +551,7 @@ const BlueprintSection: React.FC = () => {
           }}
         >
           <img
-            src="/ex1.png"
+            src="https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ex1.png"
             alt="Blueprint visual"
             style={{ width: "100%", height: "100%", objectFit: "contain" }}
           />

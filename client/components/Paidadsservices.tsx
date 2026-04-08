@@ -35,8 +35,8 @@ const services: Service[] = [
       "Programmatic & Display Advertising",
       "Campaign setup, optimisation & reporting",
     ],
-    image: "DA 1.png",
-    hoverImage: "DA.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/DA+1.png",
+    hoverImage: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/DA.png",
   },
   {
     id: "02",
@@ -50,8 +50,8 @@ const services: Service[] = [
       "End-to-end campaign management",
       "Performance tracking and ROI reporting",
     ],
-    image: "Influencer marketing-1.png",
-    hoverImage: "Influencer marketing.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/Influencer marketing-1.png",
+    hoverImage: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/Influencer marketing.png",
   },
   {
     id: "03",
@@ -65,8 +65,8 @@ const services: Service[] = [
       "Community management and engagement",
       "Growth tracking and monthly reporting",
     ],
-    image: "SMO-1.png",
-    hoverImage: "SMO.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/SMO-1.png",
+    hoverImage: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/SMO.png",
   },
   {
     id: "04",
@@ -80,8 +80,8 @@ const services: Service[] = [
       "Community management and response handling",
       "Monthly performance analysis and reporting",
     ],
-    image: "SMM-1.png",
-    hoverImage: "SMM.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/SMM-1.png",
+    hoverImage: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/SMM.png",
   },
 ];
 

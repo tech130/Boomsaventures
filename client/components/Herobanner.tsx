@@ -1,8 +1,8 @@
 import React from "react";
 
 // ── REPLACE YOUR IMAGES HERE ──────────────────────────────────────────────────
-const LEFT_SPRING_IMAGE  = "/spring1.png";   // 👈 your left spring image
-const RIGHT_SPRING_IMAGE = "/spring1.png";  // 👈 your right spring image
+const LEFT_SPRING_IMAGE  = "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/spring1.png";   // 👈 your left spring image
+const RIGHT_SPRING_IMAGE = "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/spring1.png";  // 👈 your right spring image
 // ─────────────────────────────────────────────────────────────────────────────
 
 const ArrowIcon: React.FC<{ color?: string }> = ({ color = "#4C4C4C" }) => (

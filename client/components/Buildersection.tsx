@@ -372,7 +372,7 @@ With the blueprint locked, we get to work. We develop your creative assets, buil
           }}
         >
           <img
-            src="/ex2.png"
+            src="https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ex2.png"
             alt="Build visual"
             style={{ width: "100%", height: "100%", objectFit: "contain" }}
           />

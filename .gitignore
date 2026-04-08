@@ -26,5 +26,3 @@ dist-ssr
 .config/
 !.env
 
-*.mp4
-public/*.mp4

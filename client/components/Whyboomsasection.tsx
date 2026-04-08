@@ -243,7 +243,7 @@ margin: 0 auto;
             </div>
             <div className="why-image-wrap">
               <img
-                src="ser11.png"
+                src="https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ser11.png"
                 alt="BOOMSA — Built for Scale"
               />
             </div>

@@ -10,11 +10,11 @@ import Benchmarksection from "@/components/Benchmarksection";
 
 // 👇 Change these paths to match your image filenames in /public/images/
 const IMAGES = {
-  blueprint: "/ex1.png",
-  build:     "/ex2.png",
-  broadcast: "/ex3.png",
-  boost:     "/ex4.png",
-  benchmark: "/ex5.png",
+  blueprint: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ex1.png",
+  build:     "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ex2.png",
+  broadcast: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ex3.png",
+  boost:     "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ex4.png",
+  benchmark: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ex5.png",
 };
 
 const BG_IMAGES = {

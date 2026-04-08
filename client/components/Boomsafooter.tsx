@@ -169,7 +169,7 @@ export default function BoomsaFooter() {
             <div style={{ maxWidth: 402, display: "flex", flexDirection: "column", gap: 16 }}>
               <Link to="/">
                 <img
-                  src="/logo-red.png"
+                  src="https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/logo-red.png"
                   alt="BOOMSA"
                   style={{ height: 32, width: "auto", display: "block" }}
                 />

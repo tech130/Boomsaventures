@@ -19,7 +19,7 @@ const CARDS: CardData[] = [
     subtitle: "Discovery & Strategy",
     desc: "We study your market, map your audience, and build a channel strategy across SEO, social, paid, and creative before a single campaign goes live.",
     num: "01", label: "Discovery & Strategy",
-    img: "serv1.png",
+    img: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/serv1.png",
     orbs: [
       { color: "#cf000c", size: "100%", top: "20%", left: "-15%", opacity: 0.9 },
       { color: "#cf000c", size: "100%", top: "20%", left: "-15%", opacity: 0.9 },
@@ -30,7 +30,7 @@ const CARDS: CardData[] = [
     subtitle: "Website & Digital Foundation",
     desc: "A high-performance website is where every campaign lands. We build fast, conversion-ready websites that are SEO-optimised and built to turn visitors into customers.",
     num: "02", label: "Website & Digital Foundation",
-    img: "serv2.png",
+    img: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/serv2.png",
     orbs: [
       { color: "#cf000c", size: "100%", top: "20%", left: "-15%", opacity: 0.9 },
       { color: "#cf000c", size: "100%", top: "20%", left: "-15%", opacity: 0.9 },
@@ -41,7 +41,7 @@ const CARDS: CardData[] = [
     subtitle: "Content, Creative & Influence",
     desc: "We produce brand-aligned creatives and connect you with the right influencers to build authentic reach across every platform your audience is on.",
     num: "03", label: "Content, Creative & Influence",
-    img: "serv3.png",
+    img: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/serv3.png",
     orbs: [
       { color: "#cf000c", size: "100%", top: "20%", left: "-15%", opacity: 0.9 },
       { color: "#cf000c", size: "100%", top: "20%", left: "-15%", opacity: 0.9 },
@@ -52,7 +52,7 @@ const CARDS: CardData[] = [
     subtitle: "Campaign Activation & Advertising",
     desc: "Paid search, paid social, programmatic, SMO. Every channel activated with intent, managed in real time, and optimised for performance.",
     num: "04", label: "SEO & Organic",
-    img: "serv4.png",
+    img: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/serv4.png",
     orbs: [
       { color: "#cf000c", size: "100%", top: "20%", left: "-15%", opacity: 0.9 },
       { color: "#cf000c", size: "100%", top: "20%", left: "-15%", opacity: 0.9 },
@@ -63,7 +63,7 @@ const CARDS: CardData[] = [
     subtitle: "Reporting & Growth Planning",
     desc: "Clear monthly reporting with honest attribution, performance insights, and the next strategic move always mapped out ahead of time.",
     num: "05", label: "Reporting & Growth Planning",
-    img: "serv5.png",
+    img: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/serv5.png",
     orbs: [
       { color: "#cf000c", size: "100%", top: "20%", left: "-15%", opacity: 0.9 },
       { color: "#cf000c", size: "100%", top: "20%", left: "-15%", opacity: 0.9 },
@@ -71,10 +71,10 @@ const CARDS: CardData[] = [
     ],
   },
   {
-    subtitle: "Lifecycle Marketing & Loyalty",
+    subtitle: "Reporting & Growth Planning",
     desc: "Customer journey automation, segmentation strategy, and loyalty programmes that maximise lifetime value.",
-    num: "06", label: "CRM & Retention",
-    img: "https://placehold.co/863x1294/0a0a1a/222244?text=Slide+6",
+    num: "05", label: "CRM & Retention",
+    img: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/serv5.png",
     orbs: [
       { color: "#cf000c", size: "100%", top: "20%", left: "-15%", opacity: 0.9 },
       { color: "#cf000c", size: "100%", top: "20%", left: "-15%", opacity: 0.9 },

@@ -368,7 +368,7 @@ Once live, we never set and forget. We analyse performance data continuously, cu
           }}
         >
           <img
-            src="/ex4.png"
+            src="https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ex4.png"
             alt="Build visual"
             style={{ width: "100%", height: "100%", objectFit: "contain" }}
           />

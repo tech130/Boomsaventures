@@ -33,8 +33,8 @@ const services: Service[] = [
       "Ad creatives for paid campaigns",
       "Video editing and motion content",
     ],
-    image: "Creative & Design-1.png",
-    hoverImage: "Creative & Design.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/Creative+&+Design-1.png",
+    hoverImage: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/Creative+&+Design.png",
   },
   {
     number: "02",
@@ -47,8 +47,8 @@ const services: Service[] = [
       "Keyword strategy and content planning",
       "Local, national and international SEO",
     ],
-    image: "SEO-1.png",
-    hoverImage: "SEO.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/SEO-1.png",
+    hoverImage: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/SEO.png",
   },
   {
     number: "03",
@@ -61,8 +61,8 @@ const services: Service[] = [
       "SEO-ready architecture and structure",
       "Ongoing maintenance and support",
     ],
-    image: "Web Development-1.png",
-    hoverImage: "Web Development.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/Web+Development-1.png",
+    hoverImage: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/Web+Development.png",
   },
   {
     number: "04",
@@ -75,8 +75,8 @@ const services: Service[] = [
       "SEO-led content for organic growth",
       "Brand storytelling across formats and platforms",
     ],
-    image: "CM-1.png",
-    hoverImage: "CM.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/CM-1.png",
+    hoverImage: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/CM.png",
   },
 ];
 

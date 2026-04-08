@@ -12,56 +12,56 @@ const SERVICES: Service[] = [
     title: "Creative & Design",
     description:
       "We build brand-aligned visuals, campaign creatives, and content that earns attention across every format and platform. From concept to final asset — sharp, strategic, and on brand.",
-    image: "/s1.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/s1.png",
     slug: "/Creative-Design",
   },
   {
     title: "Influencer Marketing",
     description:
       "We identify, brief, and manage creator partnerships that connect your brand to the right audiences authentically. Every collaboration is scoped for reach, relevance, and results.",
-    image: "/s2.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/s2.png",
     slug: "/InfluencerMarket",
   },
   {
     title: "Web Development",
     description:
       "Your website is your best-performing salesperson. We build fast, conversion-ready websites that are SEO-optimised, mobile-first, and built to grow with your business.",
-    image: "/s3.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/s3.png",
     slug: "/webDev",
   },
   {
     title: "Social Media Optimization (SMO)",
     description:
       "Your audience lives on social. We make sure your brand shows up, stands out, and keeps them coming back. Organic strategy, content, and community — built for growth.",
-    image: "/s4.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/s4.png",
     slug: "/Smo",
   },
   {
     title: "Digital Advertising",
     description:
       "Every ad placed with purpose. We run paid campaigns across search, social, and programmatic networks — the right audience, at the right moment, at the right cost.",
-    image: "/s5.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/s5.png",
     slug: "/Digital-ads",
   },
   {
     title: "Social Media Management",
     description:
       "Consistent presence. Consistent growth. We handle your content calendar, publishing, engagement, and reporting across every platform so your brand never goes quiet.",
-    image: "/s6.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/s6.png",
     slug: "/Smm",
   },
   {
     title: "SEO & Content Strategy",
     description:
       "Rank higher, reach further. We craft data-driven SEO strategies and content plans that drive organic traffic, build authority, and keep your brand visible long-term.",
-    image: "/s7.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/s7.png",
     slug: "/Seo",
   },
   {
     title: "Brand & Campaign Consulting",
     description:
       "From positioning to go-to-market, we partner with your team to shape campaigns that are coherent, compelling, and built to convert across every channel you operate in.",
-    image: "/s8.png",
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/s8.png",
     slug: "/ContentMarket",
   },
 ];

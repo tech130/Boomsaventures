@@ -19,39 +19,39 @@ import { useEffect, useRef, useState } from "react";
 const VIDEO_COLUMNS: string[][] = [
   // ── Column 1 (top → bottom) ──────────────────────────────────────────────
   [
-    "/11.mp4",
-    "/12.mp4",
-    "/10.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/11.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/12.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/10.mp4",
   ],
   // ── Column 2 (bottom → top) ──────────────────────────────────────────────
   [
-    "/14.mp4",
-    "/15.mp4",
-    "/16.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/14.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/15.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/16.mp4",
   ],
   // ── Column 3 (top → bottom) ──────────────────────────────────────────────
   [
-    "/3.mp4",
-    "/7.mp4",
-    "/9.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/3.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/7.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/9.mp4",
   ],
   // ── Column 4 (bottom → top) ──────────────────────────────────────────────
   [
-    "/10.mp4",
-    "/11.mp4",
-    "/12.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/10.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/11.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/12.mp4",
   ],
   // ── Column 5 (top → bottom) ──────────────────────────────────────────────
   [
-    "/13.mp4",
-    "/14.mp4",
-    "/15.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/13.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/14.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/15.mp4",
   ],
   // ── Column 6 (bottom → top) ──────────────────────────────────────────────
   [
-    "/16.mp4",
-    "/17.mp4",
-    "/1.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/16.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/17.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/1.mp4",
   ],
 ];
 

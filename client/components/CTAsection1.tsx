@@ -267,7 +267,7 @@ const CTAsection = () => {
 
             {/* Layer 1 — Team image fully on top of orbs */}
             <img
-              src="cta.png"
+              src="https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/cta.png"
               alt="Team working on marketing campaigns"
               style={{
                 position: "absolute",
