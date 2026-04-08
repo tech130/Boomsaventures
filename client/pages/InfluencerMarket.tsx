@@ -35,8 +35,8 @@ const INFLUENCER_SERVICE: ServiceItem = {
     "Content review and brand approval process built into every campaign.",
     "Full performance reporting including reach, engagement and conversion data.",
   ],
-  image: "/0IM.png",
-  hoverImage: "/IM 1.png",
+  image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/IM+1.png",
+  hoverImage: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/IM+1.png",
 };
 
 const STATS = [

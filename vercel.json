@@ -1,0 +1,23 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/services", "destination": "/index.html" },
+    { "source": "/expertise", "destination": "/index.html" },
+    { "source": "/paid-ads", "destination": "/index.html" },
+    { "source": "/organic-ads", "destination": "/index.html" },
+    { "source": "/case-studies", "destination": "/index.html" },
+    { "source": "/blog", "destination": "/index.html" },
+    { "source": "/blog/:id", "destination": "/index.html" },
+    { "source": "/admin/login", "destination": "/index.html" },
+    { "source": "/admin", "destination": "/index.html" },
+    { "source": "/digital-ads", "destination": "/index.html" },
+    { "source": "/Smo", "destination": "/index.html" },
+    { "source": "/Smm", "destination": "/index.html" },
+    { "source": "/Seo", "destination": "/index.html" },
+    { "source": "/WebDev", "destination": "/index.html" },
+    { "source": "/Creative-Design", "destination": "/index.html" },
+    { "source": "/InfluencerMarket", "destination": "/index.html" },
+    { "source": "/Contentmarket", "destination": "/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

@@ -36,8 +36,8 @@ const CONTENT_SERVICE: ServiceItem = {
     "Distribution strategy built in so every piece of content reaches the right audience.",
     "Performance tracking on every piece including traffic, engagement and conversions.",
   ],
-  image: "/0CM.png",
-  hoverImage: "/CM 1.png",
+  image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/CM+1.png",
+  hoverImage: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/CM+1.png",
 };
 
 const STATS = [

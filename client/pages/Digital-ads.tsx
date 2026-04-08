@@ -37,8 +37,8 @@ const PAID_SERVICES: ServiceItem[] = [
       "Transparent reporting with clear attribution on every pound and rupee spent.",
       "Continuous optimisation so performance improves the longer we run.",
     ],
-    image: "/Dig.png",
-    hoverImage: "/Dighov.png", // ← replace with your actual second image
+    image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/Dighov.png",
+    hoverImage: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/Dighov.png", // ← replace with your actual second image
   },
   {
     id: 2,

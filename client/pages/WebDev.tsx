@@ -36,8 +36,8 @@ const WEBDEV_SERVICE: ServiceItem = {
     "Conversion-focused layouts and user journeys designed to drive action.",
     "Ongoing maintenance and support so your website never falls behind.",
   ],
-  image: "/WD 1.png",
-  hoverImage: "/WD 1.png",
+  image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/0WD.png",
+  hoverImage: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/WD+1.png",
 };
 
 const STATS = [

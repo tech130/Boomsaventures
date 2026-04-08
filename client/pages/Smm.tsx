@@ -35,8 +35,8 @@ const SMM_SERVICE: ServiceItem = {
     "Brand voice maintained across every piece of content we produce.",
     "Monthly performance report with engagement, reach and growth data.",
   ],
-  image: "/0SMM 1.png",
-  hoverImage: "/0SMM 1.png",
+  image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/0SMM+1.png",
+  hoverImage: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/0SMM+1.png",
 };
 
 const STATS = [

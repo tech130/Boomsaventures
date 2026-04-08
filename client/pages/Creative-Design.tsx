@@ -36,8 +36,8 @@ const CREATIVE_SERVICE: ServiceItem = {
     "Creative briefs developed collaboratively so every output is on brand.",
     "Fast turnaround without compromising on quality or brand standards.",
   ],
-  image: "/0CD 1.png",
-  hoverImage: "/0CD 1.png",
+  image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/0CD+1.png",
+  hoverImage: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/0CD+1.png",
 };
 
 const STATS = [
