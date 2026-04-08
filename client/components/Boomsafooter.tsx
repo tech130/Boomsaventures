@@ -185,7 +185,7 @@ export default function BoomsaFooter() {
                   lineHeight: 1.6,
                 }}
               >
-                Empowering brands to connect with top NRI creators across the world. We help you scale globally through authentic influencer-driven marketing.
+                Boomsa is a full-service digital marketing company specialising in web development, SEO, creative, social media, influencer marketing, and programmatic advertising.
               </p>
               <div
                 style={{
@@ -195,7 +195,7 @@ export default function BoomsaFooter() {
                   fontWeight: 400,
                 }}
               >
-                boomsa@example.com
+                hey@boomsaventures.com
               </div>
             </div>
 

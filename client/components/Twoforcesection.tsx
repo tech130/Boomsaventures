@@ -381,7 +381,7 @@ export function TwoForcesSection({
               label="Paid Media"
               number="01"
               href={paidHref}
-              title={<>Paid<br />Ads</>}
+              title={<>Performance<br />Services</>}
               description="From Google Search to Meta to programmatic display
 We build and manage paid campaigns that hit the right people at the right moment. Every rupee tracked. Every click intentional."
               tags={["Paid Search (Google & Bing)", "Paid Social (Meta, LinkedIn, X)", "Programmatic Advertising", "Campaign setup", "Management & Reporting"]}
@@ -396,7 +396,7 @@ We build and manage paid campaigns that hit the right people at the right moment
               label="Organic Growth"
               number="02"
               href={organicHref}
-              title={<>Organic<br />Ads</>}
+              title={<>Creative &<br />Growth Services</>}
               description="Sustainable visibility built through search engine optimisation, content strategy, and platform growth. 
 We make your brand the one people find and keep coming back to."
               tags={["On-page & off-page SEO", "Keyword strategy & content", "Local & national SEO", "Monthly performance tracking"]}
@@ -412,8 +412,8 @@ We make your brand the one people find and keep coming back to."
           <SwipeCTA
             leftHref={paidHref}
             rightHref={organicHref}
-            leftLabel="Left to Paid Ads"
-            rightLabel="Right to Organic Ads"
+            leftLabel="Left to Paid Media"
+            rightLabel="Right to Organic Growth"
             centerImage={ctaImage}
           />
         </div>

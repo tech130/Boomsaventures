@@ -154,7 +154,7 @@ export function TextSection() {
                 margin: 0,
               }}
             >
-              Shaping Campaigns
+              Building Systems
               <br />
               That Make Brands
               <br />
@@ -169,15 +169,14 @@ export function TextSection() {
               <p
                 className="hero-animate-3"
                 style={{
-                  fontSize: "23.24px",
+                  fontSize: "20.24px",
                   fontWeight: 400,
                   color: "#131313",
                   lineHeight: 1.5,
                   margin: 0,
                 }}
               >
-                We're an AdTech company focused on building performance systems
-                that solve real growth problems.
+                Boomsa is a full-service digital marketing company. We go beyond running campaigns. We build marketing systems that grow with your business, get smarter over time, and deliver results that compound. Strategy first, performance always, and completely built around your growth.
               </p>
               <p
                 className="hero-animate-3"
