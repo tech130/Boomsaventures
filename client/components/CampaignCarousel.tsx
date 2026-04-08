@@ -1,125 +1,58 @@
 import { useEffect, useRef, useState } from "react";
 
 // ─────────────────────────────────────────────────────────────────────────────
-// LOCAL VIDEOS — place your video files inside /public/videos/
-// Then reference them as "/videos/your-file.mp4"
-//
-// Example folder structure:
-//   /public
-//     /videos
-//       col1-vid1.mp4
-//       col1-vid2.mp4
-//       col2-vid1.mp4
-//       ... etc
-//
+// IMAGE COLUMNS — replace these URLs with your actual image URLs
 // Columns 1, 3, 5 → scroll TOP to BOTTOM
 // Columns 2, 4, 6 → scroll BOTTOM to TOP
-// Each column needs at least 3 videos for a smooth seamless loop.
+// Each column needs at least 3 images for a smooth seamless loop.
 // ─────────────────────────────────────────────────────────────────────────────
-const VIDEO_COLUMNS: string[][] = [
+const IMAGE_COLUMNS: string[][] = [
   // ── Column 1 (top → bottom) ──────────────────────────────────────────────
   [
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/11.mp4",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/12.mp4",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/10.mp4",
+   
+
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/224.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/case1.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/222.png",
   ],
   // ── Column 2 (bottom → top) ──────────────────────────────────────────────
   [
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/14.mp4",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/15.mp4",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/16.mp4",
+   "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/111.jpg",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/case2.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/112.jpg",
   ],
   // ── Column 3 (top → bottom) ──────────────────────────────────────────────
   [
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/3.mp4",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/7.mp4",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/9.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/111.jpg",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/case3.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/223.png",
   ],
   // ── Column 4 (bottom → top) ──────────────────────────────────────────────
   [
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/10.mp4",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/11.mp4",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/12.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/224.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/case2.2.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/1.png",
   ],
   // ── Column 5 (top → bottom) ──────────────────────────────────────────────
   [
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/13.mp4",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/14.mp4",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/15.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/222.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/case1.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/112.jpg",
   ],
   // ── Column 6 (bottom → top) ──────────────────────────────────────────────
   [
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/16.mp4",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/17.mp4",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/1.mp4",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/223.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/case2.2.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/case2.png",
   ],
 ];
 
 const SPEED = 82; // px per second — increase to scroll faster
 
 // ─────────────────────────────────────────────────────────────────────────────
-// forcePlay — bulletproof muted autoplay
-// Local files have zero CORS issues so this is much simpler than S3.
-// Still handles: React muted prop bug, mobile autoplay policy, tab switching.
+// ImageCard
 // ─────────────────────────────────────────────────────────────────────────────
-function forcePlay(el: HTMLVideoElement): () => void {
-  // Fix React's known bug — muted JSX prop only sets DOM property,
-  // NOT the HTML attribute. Browsers check the attribute for autoplay.
-  el.muted       = true;
-  el.loop        = true;
-  el.playsInline = true;
-  el.preload     = "auto";
-  (el as any).defaultMuted = true;
-  el.setAttribute("muted",       "");
-  el.setAttribute("loop",        "");
-  el.setAttribute("playsinline", "");
-  el.setAttribute("preload",     "auto");
-
-  let retries   = 0;
-  let cancelled = false;
-
-  function tryPlay() {
-    if (cancelled || !el.paused) return;
-    el.play().catch(() => {
-      if (!cancelled && retries < 10) {
-        retries++;
-        setTimeout(tryPlay, Math.min(80 * retries, 2000));
-      }
-    });
-  }
-
-  // Try on every readiness event
-  const events = ["loadedmetadata", "loadeddata", "canplay", "canplaythrough"];
-  events.forEach((e) => el.addEventListener(e, tryPlay, { once: true, passive: true }));
-
-  // Try immediately — local files are often already cached
-  tryPlay();
-
-  // Re-play when tab becomes visible (browsers pause background tabs)
-  const onVisible = () => { if (!document.hidden && !cancelled) tryPlay(); };
-  document.addEventListener("visibilitychange", onVisible, { passive: true });
-
-  // Gesture fallback for strict mobile
-  const onGesture = () => { retries = 0; tryPlay(); };
-  document.addEventListener("click",      onGesture, { once: true, passive: true });
-  document.addEventListener("touchstart", onGesture, { once: true, passive: true });
-
-  return () => {
-    cancelled = true;
-    events.forEach((e) => el.removeEventListener(e, tryPlay));
-    document.removeEventListener("visibilitychange", onVisible);
-    document.removeEventListener("click",            onGesture);
-    document.removeEventListener("touchstart",       onGesture);
-    el.pause();
-    el.src = ""; // release memory / file handle
-    el.load();
-  };
-}
-
-// ─────────────────────────────────────────────────────────────────────────────
-// VideoCard
-// ─────────────────────────────────────────────────────────────────────────────
-function VideoCard({
+function ImageCard({
   src,
   width,
   height,
@@ -128,26 +61,11 @@ function VideoCard({
   width: number;
   height: number;
 }) {
-  const ref      = useRef<HTMLVideoElement>(null);
-  const cleanRef = useRef<(() => void) | null>(null);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    cleanRef.current?.();
-    cleanRef.current = forcePlay(el);
-    return () => { cleanRef.current?.(); cleanRef.current = null; };
-  }, [src]);
-
   return (
     <div style={{ width, height, flexShrink: 0, background: "#111", position: "relative", overflow: "hidden" }}>
-      <video
-        ref={ref}
+      <img
         src={src}
-        muted
-        loop
-        playsInline
-        preload="auto"
+        alt=""
         style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
       />
       {/* Bottom fade for visual depth */}
@@ -163,23 +81,23 @@ function VideoCard({
 // InfiniteColumn — 3-copy seamless vertical loop, zero gap, no cut
 // ─────────────────────────────────────────────────────────────────────────────
 function InfiniteColumn({
-  videos,
+  images,
   direction,
   cardWidth,
   cardHeight,
   offset,
 }: {
-  videos: string[];
+  images: string[];
   direction: "down" | "up";
   cardWidth: number;
   cardHeight: number;
   offset: number;
 }) {
-  const listH  = cardHeight * videos.length;
+  const listH  = cardHeight * images.length;
   const looped = ((offset % listH) + listH) % listH;
   const baseY  = -listH;
   const ty     = direction === "down" ? baseY + looped : baseY - looped;
-  const items  = [...videos, ...videos, ...videos];
+  const items  = [...images, ...images, ...images];
 
   return (
     <div style={{ width: cardWidth, flexShrink: 0, overflow: "hidden", height: "100%" }}>
@@ -191,7 +109,7 @@ function InfiniteColumn({
         willChange: "transform",
       }}>
         {items.map((src, i) => (
-          <VideoCard key={i} src={src} width={cardWidth} height={cardHeight} />
+          <ImageCard key={i} src={src} width={cardWidth} height={cardHeight} />
         ))}
       </div>
     </div>
@@ -303,12 +221,12 @@ export default function CampaignCarousel() {
               "inset 0 0 0 1px rgba(0,0,0,0.9)",
             ].join(", "),
           }}>
-            {/* Video columns */}
+            {/* Image columns */}
             <div style={{ display: "flex", width: "100%", height: "100%", overflow: "hidden" }}>
-              {VIDEO_COLUMNS.slice(0, visibleCols).map((videos, colIdx) => (
+              {IMAGE_COLUMNS.slice(0, visibleCols).map((images, colIdx) => (
                 <InfiniteColumn
                   key={colIdx}
-                  videos={videos}
+                  images={images}
                   direction={colIdx % 2 === 0 ? "down" : "up"}
                   cardWidth={cardWidth}
                   cardHeight={cardHeight}
@@ -317,16 +235,11 @@ export default function CampaignCarousel() {
               ))}
             </div>
 
-            {/* CRT scanlines */}
-            
-
             {/* Screen-edge vignette */}
             <div style={{
               position: "absolute", inset: 0, pointerEvents: "none", zIndex: 4,
               background: "radial-gradient(ellipse at 50% 50%, transparent 46%, rgba(0,0,0,0.72) 100%)",
             }} />
-
-           
           </div>
 
           {/* Bezel inner inset shadow */}
