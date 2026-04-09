@@ -7,39 +7,7 @@ const navItems = [
   { label: "Services", href: "/services" },
   { label: "Expertise", href: "/expertise" },
   { label: "Case Studies", href: "/case-studies" },
-  // { label: "Blogs", href: "/blog" },
 ];
-
-const pageLines: Record<string, string[]> = {
-  "/": [
-    "grow with us",
-    "bold meets smart",
-    "built to convert",
-    "reach them now",
-    "clicks to clients",
-  ],
-  "/services": [
-    "scale with us",
-    "built for results",
-    "all in-house",
-    "tailored for you",
-    "goals come first",
-  ],
-  "/expertise": [
-    "ads that pay",
-    "data meets creativity",
-    "every channel covered",
-    "funnels fully fixed",
-    "growth is us",
-  ],
-  "/case-studies": [
-    "proof in numbers",
-    "real brands. real results",
-    "strategy meets execution",
-    "work speaks louder",
-    "seen it all",
-  ],
-};
 
 function getPageName(pathname: string): string {
   const item = navItems.find((n) => n.href === pathname);
@@ -85,13 +53,10 @@ function scrollToForm(e: React.MouseEvent) {
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [lineIndex, setLineIndex] = useState(0);
-  const [showPageName, setShowPageName] = useState(false);
   const overlayRef = useRef<HTMLDivElement>(null);
   const location = useLocation();
 
   const pathname = location.pathname;
-  const lines = pageLines[pathname] ?? pageLines["/"];
   const pageName = getPageName(pathname);
 
   useEffect(() => {
@@ -111,36 +76,10 @@ export function Navbar() {
     return () => document.removeEventListener("mousedown", handleClick);
   }, [isOpen]);
 
-  useEffect(() => {
-    setLineIndex(0);
-    setShowPageName(false);
-  }, [pathname]);
-
-  useEffect(() => {
-    if (!scrolled) return;
-    let timeout: ReturnType<typeof setTimeout>;
-
-    const cycle = () => {
-      timeout = setTimeout(() => {
-        setShowPageName(true);
-        timeout = setTimeout(() => {
-          setShowPageName(false);
-          setLineIndex((prev) => (prev + 1) % lines.length);
-          cycle();
-        }, 800);
-      }, 4000);
-    };
-
-    cycle();
-    return () => clearTimeout(timeout);
-  }, [scrolled, lineIndex, lines.length]);
-
   const handleScrollDown = (e: React.MouseEvent) => {
     e.stopPropagation();
     window.scrollBy({ top: window.innerHeight, behavior: "smooth" });
   };
-
-  const displayText = showPageName ? pageName : lines[lineIndex];
 
   return (
     <>
@@ -199,7 +138,6 @@ export function Navbar() {
                 key={item.label}
                 to={item.href}
                 className="block text-white text-[16px] font-medium py-2 hover:text-white/80 transition-colors"
-                aria-label="Close menu"
                 onClick={() => setIsOpen(false)}
               >
                 {item.label}
@@ -242,9 +180,9 @@ export function Navbar() {
             className="flex items-center gap-3 px-2 py-2 rounded-full"
             style={{
               width: "300px",
-              background: "rgba(15, 15, 15, 0.55)",
-              backdropFilter: "blur(18px)",
-              WebkitBackdropFilter: "blur(18px)",
+              background: "rgba(15, 15, 15, 0.45)",
+              backdropFilter: "blur(24px)",
+              WebkitBackdropFilter: "blur(24px)",
               border: "1px solid rgba(255,255,255,0.08)",
             }}
           >
@@ -261,21 +199,20 @@ export function Navbar() {
               <ScrollDownIcon />
             </button>
 
-            {/* Text */}
+            {/* Page name only */}
             <div
               className="flex-1 overflow-hidden flex items-center justify-center"
               style={{ height: "24px" }}
             >
               <span
-                key={displayText}
-                className="text-white text-[14px] tracking-wide select-none whitespace-nowrap"
+                key={pageName}
+                className="text-white text-[14px] tracking-wide select-none whitespace-nowrap font-semibold"
                 style={{
-                  fontWeight: showPageName ? 600 : 400,
                   animation: "fadeSlide 0.35s ease",
                   display: "block",
                 }}
               >
-                {displayText}
+                {pageName}
               </span>
             </div>
 
@@ -307,9 +244,9 @@ export function Navbar() {
           <div
             className="absolute bottom-full mb-3 left-1/2 -translate-x-1/2 w-[260px] rounded-2xl overflow-hidden"
             style={{
-              background: "rgba(20, 20, 20, 0.65)",
-              backdropFilter: "blur(24px)",
-              WebkitBackdropFilter: "blur(24px)",
+              background: "rgba(20, 20, 20, 0.55)",
+              backdropFilter: "blur(28px)",
+              WebkitBackdropFilter: "blur(28px)",
               border: "1px solid rgba(245, 64, 8, 0.3)",
               boxShadow: "0 0 30px rgba(199, 31, 31, 0.15)",
             }}
@@ -320,7 +257,6 @@ export function Navbar() {
                   key={item.label}
                   to={item.href}
                   className="block text-white/80 hover:text-white text-[15px] font-medium py-2.5 border-b border-white/5 last:border-0 transition-colors"
-                  aria-label="Close menu"
                   onClick={() => setIsOpen(false)}
                 >
                   {item.label}
