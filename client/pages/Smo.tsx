@@ -35,7 +35,7 @@ const SMO_SERVICE: ServiceItem = {
     "Engagement management to build community and brand loyalty.",
     "Monthly performance review with clear growth metrics and next steps.",
   ],
-  image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/0SMO.png",
+  image: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/SMO+1.png",
   hoverImage: "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/SMO+1.png",
 };
 

@@ -12,38 +12,38 @@ const IMAGE_COLUMNS: string[][] = [
    
 
     "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/224.png",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/case1.png",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/222.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad2.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad3.png",
   ],
   // ── Column 2 (bottom → top) ──────────────────────────────────────────────
   [
-   "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/111.jpg",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/case2.png",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/112.jpg",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad7.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad8.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad9.png",
   ],
   // ── Column 3 (top → bottom) ──────────────────────────────────────────────
   [
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/111.jpg",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/case3.png",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/223.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad4.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad5.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad6.png",
   ],
   // ── Column 4 (bottom → top) ──────────────────────────────────────────────
   [
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/224.png",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/case2.2.png",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/1.png",
+     "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad4.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad5.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad3.png",
   ],
   // ── Column 5 (top → bottom) ──────────────────────────────────────────────
   [
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/222.png",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/case1.png",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/112.jpg",
+     "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad7.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad4.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad3.png",
   ],
   // ── Column 6 (bottom → top) ──────────────────────────────────────────────
   [
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/223.png",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/case2.2.png",
-    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/case2.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/224.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad2.png",
+    "https://billiontags-media.s3.ap-south-1.amazonaws.com/Boomsaventures/ad3.png",
   ],
 ];
 
